@@ -18,7 +18,7 @@ Screenshots show the web build with a test camera feed made from the app icon.
 - Photo and video with timer and intervalometer
 - Grid, level and framing guides; preview filters and anamorphic desqueeze
 - Gallery as a swipeable card stack
-- Android and iOS: zoom, focus, exposure, flash, histogram, zebra stripes, focus peaking, bracketing, burst, dual preview, GPS tag
+- Android and iOS: zoom, focus, exposure, flash, histogram, zebra stripes, focus peaking, bracketing, burst, GPS tag
 - English and Indonesian; captures stay on the device
 
 ## Stack
