@@ -13,6 +13,8 @@ A camera app with manual framing and exposure tools.
 
 Screenshots show the web build with a test camera feed made from the app icon.
 
+**[Live demo](https://decamera.vercel.app/)**
+
 ## Features
 
 - Photo and video with timer and intervalometer
@@ -28,3 +30,8 @@ Flutter, Dart, camera.
 The source code is private.
 
 ![Private source repository](assets/source/private-repo.png)
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
